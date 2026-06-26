@@ -1,0 +1,9 @@
+Faltou validacao do id no conteudo
+Corrigir a conversao de numeros do menu
+f (!int.TryParse(Console.ReadLine(), out int opcaoAcessoMenuConvertida) ||
+    opcaoAcessoMenuConvertida < 1 || opcaoAcessoMenuConvertida > 5)
+{
+    throw new Exception("Digite um número de 1 a 5, conforme opções do menu");
+}
+
+OpcaoAcessoMenu = opcaoAcessoMenuConvertida;
